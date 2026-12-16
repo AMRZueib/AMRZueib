@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="296" viewBox="0 0 640 296">
+  <title>AMR Zueib — Software Engineer</title>
+  <defs>
+    <linearGradient id="night" x2="1" y2="1">
+      <stop stop-color="#091221"/><stop offset="1" stop-color="#142D4E"/>
+    </linearGradient>
+    <pattern id="gridAMR" width="64" height="36" patternUnits="userSpaceOnUse">
+      <path d="M0 0L64 36M0 36L64 0" stroke="#5BA7EC" opacity=".09"/>
+    </pattern>
+  </defs>
+  <rect width="640" height="296" fill="url(#night)"/>
+  <rect width="640" height="296" fill="url(#gridAMR)"/>
+  <g transform="translate(140.8 0) scale(.175)">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2048 768" width="2048" height="768" role="img" aria-label="AMR Connected Intelligence Horizontal Logo">
+  <defs>
+    <linearGradient id="amr-hor-top-right" gradientUnits="userSpaceOnUse" x1="413.85" y1="144.00" x2="621.70" y2="268.71">
+      <stop offset="0%" stop-color="#24A9FA"/>
+      <stop offset="52%" stop-color="#74E5FF"/>
+      <stop offset="100%" stop-color="#38C6FF"/>
+    </linearGradient>
+    <linearGradient id="amr-hor-top-left" gradientUnits="userSpaceOnUse" x1="206.00" y1="301.97" x2="413.85" y2="144.00">
+      <stop offset="0%" stop-color="#0564CC"/>
+      <stop offset="55%" stop-color="#199CF6"/>
+      <stop offset="100%" stop-color="#4BD0FF"/>
+    </linearGradient>
+    <linearGradient id="amr-hor-m-top-left" gradientUnits="userSpaceOnUse" x1="206.00" y1="364.32" x2="326.55" y2="279.10">
+      <stop offset="0%" stop-color="#0872DD"/>
+      <stop offset="55%" stop-color="#25AAFA"/>
+      <stop offset="100%" stop-color="#5CE0FF"/>
+    </linearGradient>
+    <linearGradient id="amr-hor-m-top-mid" gradientUnits="userSpaceOnUse" x1="323.23" y1="281.18" x2="432.14" y2="374.71">
+      <stop offset="0%" stop-color="#62E0FF"/>
+      <stop offset="60%" stop-color="#28ADFA"/>
+      <stop offset="100%" stop-color="#1593F2"/>
+    </linearGradient>
+    <linearGradient id="amr-hor-m-top-right" gradientUnits="userSpaceOnUse" x1="432.14" y1="372.63" x2="621.70" y2="263.72">
+      <stop offset="0%" stop-color="#199DF6"/>
+      <stop offset="58%" stop-color="#5ADCFF"/>
+      <stop offset="100%" stop-color="#7CE8FF"/>
+    </linearGradient>
+    <linearGradient id="amr-hor-front-left" gradientUnits="userSpaceOnUse" x1="206.00" y1="343.54" x2="322.40" y2="518.13">
+      <stop offset="0%" stop-color="#199AF5"/>
+      <stop offset="50%" stop-color="#056DD5"/>
+      <stop offset="100%" stop-color="#0348A8"/>
+    </linearGradient>
+    <linearGradient id="amr-hor-front-mid" gradientUnits="userSpaceOnUse" x1="323.23" y1="310.28" x2="432.14" y2="410.05">
+      <stop offset="0%" stop-color="#086ED7"/>
+      <stop offset="55%" stop-color="#044FB3"/>
+      <stop offset="100%" stop-color="#043A8C"/>
+    </linearGradient>
+    <linearGradient id="amr-hor-front-right" gradientUnits="userSpaceOnUse" x1="432.14" y1="410.05" x2="596.76" y2="279.10">
+      <stop offset="0%" stop-color="#076ED8"/>
+      <stop offset="55%" stop-color="#1595F4"/>
+      <stop offset="100%" stop-color="#2BB7FD"/>
+    </linearGradient>
+    <linearGradient id="amr-hor-right-wall" gradientUnits="userSpaceOnUse" x1="595.10" y1="263.72" x2="595.10" y2="534.76">
+      <stop offset="0%" stop-color="#38C5FF"/>
+      <stop offset="48%" stop-color="#0C86EA"/>
+      <stop offset="100%" stop-color="#0353BC"/>
+    </linearGradient>
+    <linearGradient id="amr-hor-shadow-deep" gradientUnits="userSpaceOnUse" x1="206.00" y1="227.14" x2="580.13" y2="518.13">
+      <stop offset="0%" stop-color="#0547A6"/>
+      <stop offset="55%" stop-color="#043688"/>
+      <stop offset="100%" stop-color="#052560"/>
+    </linearGradient>
+    <linearGradient id="amr-hor-pillar-lit" gradientUnits="userSpaceOnUse" x1="289.14" y1="376.79" x2="289.14" y2="624.13">
+      <stop offset="0%" stop-color="#1CA2F7"/>
+      <stop offset="50%" stop-color="#0570D8"/>
+      <stop offset="100%" stop-color="#034AA8"/>
+    </linearGradient>
+    <linearGradient id="amr-hor-pillar-shade" gradientUnits="userSpaceOnUse" x1="289.14" y1="376.79" x2="289.14" y2="624.13">
+      <stop offset="0%" stop-color="#065AC0"/>
+      <stop offset="55%" stop-color="#043E96"/>
+      <stop offset="100%" stop-color="#052B70"/>
+    </linearGradient>
+    <linearGradient id="amr-hor-pillar-top" gradientUnits="userSpaceOnUse" x1="297.45" y1="376.79" x2="530.25" y2="447.46">
+      <stop offset="0%" stop-color="#70E4FF"/>
+      <stop offset="100%" stop-color="#1A9CF6"/>
+    </linearGradient>
+  </defs>
+  <g id="amr-hor-emblem">
+    <g id="amr-hor-base-seal" fill="#0447A6">
+      <path id="amr-hor-seal-arch-frame" d="M 206.00,264.00 L 413.85,144.00 L 621.70,264.00 L 621.70,504.01 L 568.49,534.73 L 568.49,331.31 L 432.14,410.03 L 323.23,347.15 L 259.21,384.11 L 259.21,534.73 L 206.00,504.01 L 206.00,347.53 L 323.23,279.84 L 432.14,342.73 L 541.85,279.38 L 413.85,205.48 L 206.00,325.48 Z"/>
+      <path id="amr-hor-seal-pillar-left" d="M 296.62,394.65 L 323.23,379.29 L 349.83,394.65 L 349.83,587.05 L 296.62,556.33 Z"/>
+      <path id="amr-hor-seal-pillar-center" d="M 387.25,415.87 L 440.45,446.59 L 440.45,608.65 L 413.85,624.01 L 387.25,608.65 Z"/>
+      <path id="amr-hor-seal-pillar-right" d="M 477.87,419.15 L 531.08,388.43 L 531.08,556.33 L 477.87,587.05 Z"/>
+    </g>
+    <g id="amr-hor-architectural-facets">
+      <path id="amr-hor-roof-left-endcap" d="M 206.00,264.00 L 232.60,279.36 L 232.60,310.12 L 206.00,325.48 Z" fill="url(#amr-hor-shadow-deep)"/>
+      <path id="amr-hor-roof-left-under" d="M 232.60,279.36 L 413.85,174.72 L 413.85,205.48 L 232.60,310.12 Z" fill="url(#amr-hor-shadow-deep)"/>
+      <path id="amr-hor-roof-right-inner" d="M 413.85,174.72 L 568.49,264.00 L 541.85,279.38 L 413.85,205.48 Z" fill="url(#amr-hor-shadow-deep)"/>
+      <path id="amr-hor-lw-inner-shade" d="M 232.60,362.89 L 259.21,384.11 L 259.21,534.73 L 232.60,519.37 Z" fill="url(#amr-hor-shadow-deep)"/>
+      <path id="amr-hor-rw-inner-shade" d="M 568.49,331.31 L 595.10,279.36 L 595.10,519.37 L 568.49,534.73 Z" fill="url(#amr-hor-shadow-deep)"/>
+      <path id="amr-hor-lw-front-outer" d="M 206.00,347.53 L 232.60,362.89 L 232.60,519.37 L 206.00,504.01 Z" fill="url(#amr-hor-front-left)"/>
+      <path id="amr-hor-m-arm1-front" d="M 232.60,362.89 L 323.23,310.57 L 323.23,347.15 L 259.21,384.11 Z" fill="url(#amr-hor-front-left)"/>
+      <path id="amr-hor-m-arm2-front" d="M 323.23,310.57 L 432.14,373.45 L 432.14,410.03 L 323.23,347.15 Z" fill="url(#amr-hor-front-mid)"/>
+      <path id="amr-hor-m-arm3-front" d="M 432.14,373.45 L 595.10,279.36 L 568.49,331.31 L 432.14,410.03 Z" fill="url(#amr-hor-front-right)"/>
+      <path id="amr-hor-rw-front-outer" d="M 595.10,279.36 L 621.70,264.00 L 621.70,504.01 L 595.10,519.37 Z" fill="url(#amr-hor-right-wall)"/>
+      <path id="amr-hor-roof-left-top" d="M 206.00,264.00 L 413.85,144.00 L 413.85,174.72 L 232.60,279.36 Z" fill="url(#amr-hor-top-left)"/>
+      <path id="amr-hor-roof-right-top" d="M 413.85,144.00 L 621.70,264.00 L 568.49,264.00 L 413.85,174.72 Z" fill="url(#amr-hor-top-right)"/>
+      <path id="amr-hor-m-arm1-top" d="M 206.00,347.53 L 323.23,279.84 L 323.23,310.57 L 232.60,362.89 Z" fill="url(#amr-hor-m-top-left)"/>
+      <path id="amr-hor-m-arm2-top" d="M 323.23,279.84 L 432.14,342.73 L 432.14,373.45 L 323.23,310.57 Z" fill="url(#amr-hor-m-top-mid)"/>
+      <path id="amr-hor-m-arm3-top" d="M 432.14,342.73 L 568.49,264.00 L 621.70,264.00 L 432.14,373.45 Z" fill="url(#amr-hor-m-top-right)"/>
+      <path id="amr-hor-p1-left" d="M 296.62,394.65 L 323.23,410.01 L 323.23,571.69 L 296.62,556.33 Z" fill="url(#amr-hor-pillar-lit)"/>
+      <path id="amr-hor-p1-right" d="M 323.23,410.01 L 349.83,394.65 L 349.83,587.05 L 323.23,571.69 Z" fill="url(#amr-hor-pillar-shade)"/>
+      <path id="amr-hor-p1-top" d="M 323.23,379.29 L 349.83,394.65 L 323.23,410.01 L 296.62,394.65 Z" fill="url(#amr-hor-pillar-top)"/>
+      <path id="amr-hor-p2-left" d="M 387.25,415.87 L 413.85,441.31 L 413.85,624.01 L 387.25,608.65 Z" fill="url(#amr-hor-pillar-lit)"/>
+      <path id="amr-hor-p2-right" d="M 413.85,441.31 L 440.45,446.59 L 440.45,608.65 L 413.85,624.01 Z" fill="url(#amr-hor-pillar-shade)"/>
+      <path id="amr-hor-p2-top" d="M 387.25,415.87 L 440.45,446.59 L 413.85,441.31 Z" fill="url(#amr-hor-pillar-top)"/>
+      <path id="amr-hor-p3-left" d="M 477.87,419.15 L 504.47,413.87 L 504.47,571.69 L 477.87,587.05 Z" fill="url(#amr-hor-pillar-lit)"/>
+      <path id="amr-hor-p3-right" d="M 504.47,413.87 L 531.08,388.43 L 531.08,556.33 L 504.47,571.69 Z" fill="url(#amr-hor-pillar-shade)"/>
+      <path id="amr-hor-p3-top" d="M 477.87,419.15 L 531.08,388.43 L 504.47,413.87 Z" fill="url(#amr-hor-pillar-top)"/>
+    </g>
+  </g>
+  <g id="amr-hor-wordmark" fill="#FFFFFF" transform="translate(746.00, 261.00) scale(1.2400)" aria-label="AMR">
+    <path id="amr-hor-letter-A" d="M 117,0 L 153,0 L 270,198 L 226,198 L 135,44 L 44,198 L 0,198 Z"/>
+    <path id="amr-hor-letter-M" d="M 335,0 L 368,0 L 459,103 L 550,0 L 583,0 L 583,198 L 547,198 L 547,63 L 459,161 L 371,63 L 371,198 L 335,198 Z"/>
+    <path id="amr-hor-letter-R" d="M 665,0 L 808,0 A 64.5,64.5 0 0 1 816,128.5 L 884,198 L 833,198 L 766,129 L 706,129 L 706,198 L 670,198 L 670,93 L 808,93 A 28.5,28.5 0 0 0 808,36 L 687,36 Z"/>
+  </g>
+</svg>
+
+  </g>
+  <g text-anchor="middle" font-family="Arial, sans-serif" fill="#F6FAFF" font-size="29">
+    <text x="320" y="158" font-size="32" font-weight="bold" letter-spacing="2" fill="#8BD8FF">Software Engineer</text>
+    <text x="320" y="210">Systems Architecture</text>
+    <text x="320" y="251">Infrastructure · Data &amp; AI</text>
+  </g>
+  <path d="M0 294H640" stroke="#2389D7" stroke-width="4"/>
+</svg>

@@ -1,5 +1,8 @@
 <p align="center">
-  <img src="amr-github-banner.png" width="100%" alt="AMR Zueib — Software Engineer · Systems Architecture, Infrastructure, Data &amp; AI">
+  <picture>
+    <source media="(max-width: 900px)" srcset="https://raw.githubusercontent.com/AMRZueib/AMRZueib/main/amr-mobile.svg">
+    <img src="amr-github-banner.png" width="100%" alt="AMR Zueib — Software Engineer · Systems Architecture, Infrastructure, Data &amp; AI">
+  </picture>
 </p>
 
 <div dir="rtl">
@@ -8,7 +11,7 @@
 
 أسأل الله أن أترك أثرًا طيّبًا قبل الرحيل.
 
-> **فليجدكم العدو حيث يحذر**
+<p align="center" dir="rtl"><strong>«فليجدكم العدو حيث يحذر»</strong></p>
 
 </div>
 
@@ -24,7 +27,7 @@ Convert screen recordings on Android to MP4 video, MP3 audio, or both. Preview t
 
 <p dir="rtl">حوّل تسجيلات الشاشة بصيغة LREC على أندرويد إلى فيديو أو صوت أو ملفين منفصلين، وعاين النتائج قبل حفظها.</p>
 
-[Download for Android](https://amrzueib.github.io/LREC-Converter/) · [English guide](https://github.com/AMRZueib/LREC-Converter#readme) · [الدليل العربي](https://github.com/AMRZueib/LREC-Converter/blob/main/README.ar.md)
+[APK](https://amrzueib.github.io/LREC-Converter/) · [English](https://github.com/AMRZueib/LREC-Converter#readme) · [العربية](https://github.com/AMRZueib/LREC-Converter/blob/main/README.ar.md)
 
 ## [QR Tool](https://github.com/AMRZueib/QR-Barcode-generation)
 
@@ -32,4 +35,4 @@ Create and scan QR codes on Android, Windows, Linux and macOS. Choose your color
 
 <p dir="rtl">أنشئ رموز QR وامسحها على الهاتف والحاسوب، وخصّص ألوانها وأضف شعارك.</p>
 
-[Downloads](https://github.com/AMRZueib/QR-Barcode-generation/releases) · [English guide](https://github.com/AMRZueib/QR-Barcode-generation#readme) · [الدليل العربي](https://github.com/AMRZueib/QR-Barcode-generation/blob/main/README.ar.md)
+[Downloads](https://github.com/AMRZueib/QR-Barcode-generation/releases) · [English](https://github.com/AMRZueib/QR-Barcode-generation#readme) · [العربية](https://github.com/AMRZueib/QR-Barcode-generation/blob/main/README.ar.md)
