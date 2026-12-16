@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
     <source media="(max-width: 900px)" srcset="https://raw.githubusercontent.com/AMRZueib/AMRZueib/main/amr-mobile.svg">
-    <img src="amr-github-banner.png" width="100%" alt="AMR Zueib — Software Engineer · Systems Architecture, Infrastructure, Data &amp; AI">
+    <img src="amr-github-banner.png" width="100%" alt="Amr Zueib — Software Engineer · Systems Architecture, Infrastructure, Data &amp; AI">
   </picture>
 </p>
 
