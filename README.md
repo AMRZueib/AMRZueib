@@ -1,24 +1,22 @@
-<p align="center"><img src="amr.svg" width="96" height="96" alt="AMR"></p>
-
-<h1 align="center">AMR Zueib</h1>
+<p align="center">
+  <img src="amr-github-banner.png" width="100%" alt="AMR Zueib — Software Engineer · Systems Architecture, Infrastructure, Data &amp; AI">
+</p>
 
 <div dir="rtl">
 
 أنا شابّ مسلم من هذه الأمّة، أعتزّ بإسلامي وأفخر بانتمائي إليها. أرجو أن يرى الله تعالى منّي في كلّ ما أصنع ما يحبّ ويرضى، وأن يجعل لي نصيبًا في خدمة أمّتي بما علّمني.
 
-أحبّ أن أتخيّل أن سطرًا كتبته اليوم قد ييسّر غدًا على طالبٍ مراجعة درس، أو يختصر على إنسانٍ لا أعرفه ساعاتٍ من العناء. وقبل أن أرحل، أسأل الله أن أترك أثرًا طيّبًا يبقى نفعه للناس، ولو نُسي اسمي.
+أسأل الله أن أترك أثرًا طيّبًا قبل الرحيل.
+
+> **فليجدكم العدو حيث يحذر**
 
 </div>
 
 I’m a young Muslim, proud of my faith and of belonging to this Ummah. I pray that Allah sees in everything I make what pleases Him, and that He lets me serve my community with what He has taught me.
 
-I like to imagine that a line of code I write today might help a student revisit a lesson tomorrow, or save someone I’ll never meet hours of work. Before I leave this world, I pray that I can leave behind something that continues to help people long after my name is forgotten.
+I ask Allah to help me leave something good behind before I depart this world.
 
-<div dir="rtl">
-
-> **فليجدكم العدو حيث يحذر**
-
-</div>
+---
 
 ## [LREC Converter](https://github.com/AMRZueib/LREC-Converter)
 
