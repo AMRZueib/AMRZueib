@@ -15,7 +15,7 @@
 
 </div>
 
-I’m a young Muslim, proud of my faith and of belonging to this Ummah. I pray that Allah sees in everything I make what pleases Him, and that He lets me serve my community with what He has taught me.
+A young Muslim, proud of my faith and of belonging to this Ummah. I pray that Allah sees in everything I make what pleases Him, and that He lets me serve my community with what He has taught me.
 
 I ask Allah to help me leave something good behind before I depart this world.
 
